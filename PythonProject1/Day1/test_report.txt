@@ -1,0 +1,12 @@
+AUTOMATED TEST REPORT
+====================
+
+Step: open_homepage, Result: PASS
+Step: locate_search_input, Result: PASS
+Step: enter_search_query, Result: PASS
+Step: submit_search, Result: PASS
+Step: validate_results, Result: FAIL
+  Error: Message: Search input not found by any strategy or self-healing; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+
+
+See logs and screenshots for details.

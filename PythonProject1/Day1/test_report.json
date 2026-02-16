@@ -1,0 +1,89 @@
+{
+    "steps": [
+        {
+            "step": {
+                "action": "open",
+                "url": "https://www.amazon.in"
+            },
+            "result": "Opened URL"
+        },
+        {
+            "step": {
+                "action": "click",
+                "locator": {
+                    "type": "id",
+                    "value": "nav-link-accountList"
+                }
+            },
+            "result": "Clicked element"
+        },
+        {
+            "step": {
+                "action": "click",
+                "locator": {
+                    "type": "id",
+                    "value": "continue"
+                }
+            },
+            "result": "Clicked element"
+        },
+        {
+            "step": {
+                "action": "validate",
+                "validate": {
+                    "type": "url_contains",
+                    "value": "your-account"
+                }
+            },
+            "result": "Validation step"
+        }
+    ],
+    "errors": [
+        {
+            "step": {
+                "action": "type",
+                "locator": {
+                    "type": "id",
+                    "value": "ap_email"
+                },
+                "text": "<username>"
+            },
+            "error": "Message: Element not found: {'type': 'id', 'value': 'ap_email'}; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception\n"
+        },
+        {
+            "step": {
+                "action": "type",
+                "locator": {
+                    "type": "id",
+                    "value": "ap_password"
+                },
+                "text": "<password>"
+            },
+            "error": "Message: Element not found: {'type': 'id', 'value': 'ap_password'}; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception\n"
+        },
+        {
+            "step": {
+                "action": "click",
+                "locator": {
+                    "type": "id",
+                    "value": "signInSubmit"
+                }
+            },
+            "error": "HTTPConnectionPool(host='localhost', port=61333): Max retries exceeded with url: /session/8b8cd97477c23f780c75b858d690a603/screenshot (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=61333): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        },
+        {
+            "step": {
+                "action": "validate",
+                "validate": {
+                    "type": "url_contains",
+                    "value": "your-account"
+                }
+            },
+            "error": "HTTPConnectionPool(host='localhost', port=61333): Max retries exceeded with url: /session/8b8cd97477c23f780c75b858d690a603/url (Caused by NewConnectionError(\"HTTPConnection(host='localhost', port=61333): Failed to establish a new connection: [WinError 10061] No connection could be made because the target machine actively refused it\"))"
+        }
+    ],
+    "validations": [],
+    "start_time": "2025-12-09T22:27:31.148164",
+    "end_time": "2025-12-09T22:29:40.700203",
+    "test_objective": "Test login flow on https://www.amazon.in"
+}
